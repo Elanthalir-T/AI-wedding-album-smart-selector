@@ -1,24 +1,10 @@
-# AI-wedding-album-smart-selector
-An AI-powered wedding album selector that identifies blurry and duplicate photos and helps organize the best wedding pictures.
-# AI Wedding Album Smart Selector
+# Wedding Album Smart Selector
 
-## Project Description
-AI Wedding Album Smart Selector is an AI-based project designed to identify and organize wedding photographs.
+## Epdi run pandradhu
+1. Python 3.12 install pannunga ("Add python.exe to PATH" tick pannunga).
+2. VS Code-la Microsoft "Python" extension install pannunga.
+3. File > Open Folder > wedding_selector
+4. run.py open panni, mela right side-la irukkura Run button (▶) press pannunga.
 
-## Features
-- Blurry Photo Detection
-- Duplicate Photo Detection
-- Clear Photo Selection
-- Automatic Photo Organization
-
-## Technologies Used
-- Python
-- Artificial Intelligence
-- Machine Learning
-- Image Processing
-
-## Objective
-To make wedding photo selection easier by identifying blurry and duplicate images and organizing the best photographs.
-
-## Project Status
-In Progress
+First time internet venum. App: http://localhost:8501
+Stop panna: terminal-la Ctrl+C
